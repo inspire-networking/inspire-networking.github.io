@@ -15,4 +15,4 @@ member_sign_in: "https://forms.inspire-networking.com/"
 form_key: "92ba0502-49bb-483e-b942-efdb46bc3e1e"
 analytics_id: "G-66YWLGK7TT"
 live_address: "inspire-networking.com"
-allow_search_engines: false
+allow_search_engines: true
