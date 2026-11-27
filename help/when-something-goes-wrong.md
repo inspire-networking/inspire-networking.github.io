@@ -46,7 +46,3 @@ The file's address doesn't match the uploaded photo exactly. Check the spelling,
 1. Refresh the page. You can also try it in a private browser window.
 2. Check the [Actions page](https://github.com/inspire-networking/inspire-networking.github.io/actions). A yellow dot means it's still working.
 3. Check that you clicked **Commit changes**. Your change shows on the file's **History** page once it's saved.
-
-## Still stuck?
-
-Contact [support contact to be confirmed], and tell them which file you changed and what you were trying to do.

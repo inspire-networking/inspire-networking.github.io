@@ -16,4 +16,11 @@ A few minutes later, check the page on the website.
 
 ## Bring back a deleted file
 
-Contact your support contact and tell them which file it was. Nothing is lost, as earlier versions are kept, but this takes a few more technical steps.
+Nothing is lost: the [list of changes](https://github.com/inspire-networking/inspire-networking.github.io/commits/main) keeps every deleted file.
+
+1. Open the list of changes and click the one that deleted the file. Its old text is shown in red.
+2. Open the folder the file was in, and click **Add file**, then **Create new file**.
+3. Give it exactly the same name, and paste the old text in, leaving out any `-` signs at the start of lines.
+4. Click **Commit changes...**, then **Commit changes**.
+
+A deleted photo can't be brought back this way. Upload it again from your own copy.

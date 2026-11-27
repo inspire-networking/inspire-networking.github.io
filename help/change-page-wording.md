@@ -17,7 +17,7 @@ A few minutes later, refresh the page on the website and check your change.
 - **Leave an empty line between paragraphs.**
 - **A link looks like** `[words people see](/membership/)`.
 
-**Please don't add, remove or reorder `##` sections.** The page design relies on their order, so ask your support contact first.
+**Please don't add, remove or reorder `##` sections.** The page design relies on their order.
 
 ## Common examples
 
