@@ -15,7 +15,7 @@ One file sets the meeting day, time and venue, and the social media links, acros
    Write the day in the singular, such as `Friday`. The site adds the "s" where it needs one.
 4. Click **Commit changes...**, then **Commit changes**.
 
-A few minutes later, check the footer of any page and the [Contact page](https://inspire-networking.github.io/contact-inspire/).
+A few minutes later, check the footer of any page and the [Contact page](https://inspire-networking.com/contact-inspire/).
 
 **One thing to change by hand:** the FAQ answer "Where do I sign up?" also mentions the time and venue. See [Change page wording](change-page-wording.md) and edit `membership.md`.
 

@@ -5,6 +5,6 @@
 3. Change the details inside the quote marks, or the description under the second `---`.
 4. Click **Commit changes...**, then **Commit changes**.
 
-A few minutes later, check the [Members page](https://inspire-networking.github.io/inspire-members/).
+A few minutes later, check the [Members page](https://inspire-networking.com/inspire-members/).
 
 **New photo or logo:** upload it with the same file name as the old one to replace it. See [Add or replace a photo](add-or-replace-a-photo.md).

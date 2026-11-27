@@ -5,7 +5,7 @@
 3. Click **Commit changes...**, then **Commit changes**.
 4. Open the [member images folder](https://github.com/inspire-networking/inspire-networking.github.io/tree/main/images/members). Delete their photo and logo the same way.
 
-A few minutes later, check the [Members page](https://inspire-networking.github.io/inspire-members/).
+A few minutes later, check the [Members page](https://inspire-networking.com/inspire-members/).
 
 If they were on the home page, choose someone to replace them. See [Choose members on Home](choose-members-on-home.md).
 

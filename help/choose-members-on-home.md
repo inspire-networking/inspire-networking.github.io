@@ -17,4 +17,4 @@ featured: true
 
 Keep it to 7 at a time. If more are marked, only the first 7 alphabetically appear.
 
-A few minutes later, check the [home page](https://inspire-networking.github.io/).
+A few minutes later, check the [home page](https://inspire-networking.com/).

@@ -19,7 +19,7 @@ The contact form uses Web3Forms, and the key is tied to the inbox it was created
 
 1. Go to [web3forms.com](https://web3forms.com/), click **Create Access Key** and enter the new inbox address.
 2. Open [settings.yml](https://github.com/inspire-networking/inspire-networking.github.io/blob/main/_data/settings.yml), click the **pencil icon** and replace the value of `form_key`.
-3. Click **Commit changes...**, then **Commit changes**, then send a test message from the [Contact page](https://inspire-networking.github.io/contact-inspire/).
+3. Click **Commit changes...**, then **Commit changes**, then send a test message from the [Contact page](https://inspire-networking.com/contact-inspire/).
 
 ## Google Analytics
 

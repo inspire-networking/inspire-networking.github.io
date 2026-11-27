@@ -25,4 +25,4 @@ Follow [Add or replace a photo](add-or-replace-a-photo.md) and put them in `imag
    - To add a picture inside the article, put this on its own line: `![Short description of the picture](/images/news/picture-name.jpg)`
 5. Click **Commit changes...**, then **Commit changes**.
 
-A few minutes later, check the [News page](https://inspire-networking.github.io/news/).
+A few minutes later, check the [News page](https://inspire-networking.com/news/).

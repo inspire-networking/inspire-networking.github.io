@@ -26,7 +26,7 @@ No photo yet? Skip this step. The site shows the Inspire logo until there is one
 4. Replace the sentence under the second `---` with one or two sentences about the business. Quotes and colons are fine here.
 5. Click **Commit changes...**, then **Commit changes**.
 
-A few minutes later, check the [Members page](https://inspire-networking.github.io/inspire-members/).
+A few minutes later, check the [Members page](https://inspire-networking.com/inspire-members/).
 
 To show them on the home page too, see [Choose members on Home](choose-members-on-home.md).
 
