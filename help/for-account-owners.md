@@ -27,5 +27,5 @@ The Analytics ID is the `analytics_id` line in the same file. Analytics runs onl
 
 ## Things to keep renewed
 
-- **The domain:** keep `inspire-networking.com` renewed at Domain.com. If it lapses, the website, email and members login are all at risk.
+- **The domain:** keep `inspire-networking.com` renewed at Squarespace Domains, which also holds its DNS settings. If it lapses, the website, email and members login are all at risk.
 - **Owners:** keep at least two people as owners, and store your two-factor recovery codes safely.

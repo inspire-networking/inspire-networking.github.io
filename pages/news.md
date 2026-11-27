@@ -5,7 +5,7 @@ layout: news
 nav: news
 intro: "Profiles of Inspire members and their businesses."
 list_heading: "Member spotlights"
-# Old web addresses that now lead to this page. Leave this list as it is.
+# Old web addresses that now lead to this page. You can add a line, but don't remove any.
 redirect_from:
   - /events/
   - /paella-at-jamon-jamon-bangkok/

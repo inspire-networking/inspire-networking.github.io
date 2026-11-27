@@ -7,14 +7,14 @@ If an update fails, the website keeps showing the previous version, so visitors 
 The email is about `pages build and deployment`.
 
 1. Open the [Actions page](https://github.com/inspire-networking/inspire-networking.github.io/actions) and click the top run with a red cross.
-2. Look for the file name and line number in the error. For example:
+2. Look for the file name in the error, and the line number if there is one. For example:
 
    ```
-   Reading: _members/jane-example.md ... at line 2 column 11
+   YAML Exception reading .../_members/jane-example.md: ... at line 2 column 11
    ```
 
    That means `jane-example.md`, line 2.
-3. Open that file, click the **pencil icon** and look at that line.
+3. Open that file, click the **pencil icon** and look at that line, or at the top part if no line is named.
 
 The usual causes are:
 
@@ -28,9 +28,14 @@ The usual causes are:
 
 If you can't see the problem, use [Undo a mistake](undo-a-mistake.md).
 
-## Your page shows `title:` or `date:` as text
+## A page has gone, or shows `title:` or `date:` as text
 
-The second `---` line is missing. **This doesn't send an email, so it's worth checking your page after each change.** Add `---` on its own line after the last setting.
+The second `---` line is missing from the file you changed:
+
+- In an article or member file, the settings show on the page as text.
+- In a file in `pages`, such as `about.md`, the whole page disappears and its address shows the error page.
+
+**This doesn't send an email, so it's worth checking your page after each change.** Add `---` on its own line after the last setting.
 
 ## A photo shows the Inspire logo instead
 
