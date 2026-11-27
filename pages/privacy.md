@@ -9,13 +9,13 @@ This page explains what personal data this website collects, why, and the choice
 
 ## Who we are
 
-This website is run by [legal name of Inspire], which is responsible for your personal data under Thailand's Personal Data Protection Act (PDPA). For any privacy question or request, email [privacy contact email].
+This website is run by Inspire Networking Association, which is responsible for your personal data under Thailand's Personal Data Protection Act (PDPA). For any privacy question or request, email president@inspire-networking.com
 
 ## What we collect and why
 
 ### Messages you send us
 
-When you use our contact form, we receive your name, your email address and your message. We use them to reply to you and to arrange a visit if you ask for one. The form is delivered by Web3Forms. We keep messages for [how long Inspire keeps messages].
+When you use our contact form, we receive your name, your email address and your message. We use them to reply to you and to arrange a visit if you ask for one. The form is delivered by Web3Forms. We keep messages for 14 months.
 
 ### How the site is used
 
@@ -50,7 +50,7 @@ Google, GitHub and Web3Forms process data for the purposes above, and may do so 
 
 ## Your rights
 
-Under the PDPA, you can ask us to give you access to your personal data, correct it or delete it. You can also object to or limit how we use it, and withdraw your consent at any time. To make a request, email [privacy contact email]. You can also complain to Thailand's Personal Data Protection Committee.
+Under the PDPA, you can ask us to give you access to your personal data, correct it or delete it. You can also object to or limit how we use it, and withdraw your consent at any time. To make a request, email president@inspire-networking.com. You can also complain to Thailand's Personal Data Protection Committee.
 
 ## Other websites
 
