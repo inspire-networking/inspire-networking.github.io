@@ -2,7 +2,7 @@
 title: "Privacy policy"
 permalink: /privacy/
 layout: plain
-intro: "Last updated: [date]"
+intro: "Last updated: 27 November 2026"
 ---
 
 This page explains what personal data this website collects, why, and the choices you have.
